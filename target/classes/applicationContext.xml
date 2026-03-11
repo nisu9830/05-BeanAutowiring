@@ -1,0 +1,13 @@
+<beans  xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+   <bean  id = "tE"  class = "in.ashokit.bean.TextEditor" 
+          autowire = "constructor">
+   </bean>
+    
+ <bean  id = "sc"  class = "in.ashokit.bean.SpellChecker" primary="true"/>
+   
+   <bean  id = "checker"  class = "in.ashokit.bean.SpellChecker2"/>
+
+</beans>
